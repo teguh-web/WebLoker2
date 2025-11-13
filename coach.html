@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header>
+  <nav class="navbar" data-aos="fade-down">
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo LoKer">
+    </div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search">
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="loker.html">Lowongan Pekerjaan</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+  <div id="menuToggle">
+    <input type="checkbox" id="menuCheckbox" />
+    <div class="burger-lines">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <ul id="menu">
+      <li>
+        <a href="#">
+          <label for="menuCheckbox" onclick="this.parentNode.click();">Home</label>
+        </a>
+      </li>
+      <li>
+        <a href="#about">
+          <label for="menuCheckbox" onclick="this.parentNode.click();">Dashboard</label>
+        </a>
+      </li>
+      <li><label for="menuCheckbox"><a>Inbox</a></label></li>
+      <li><label for="menuCheckbox"><a>Contact for Affiliate</a></label></li>
+    </ul>
+  </div>
+    </div>
+  </div>
+</header>
+<section class="job-detail-card" data-aos="fade-up">
+    <div class="job-image">
+      <img src="images/tenhag.jpg" alt="coach">
+    </div>
+
+    <div class="job-info">
+      <h2 class="job-title">coach</h2>
+      <p class="job-type"><i>Lapangan</i></p>
+      <h3 class="job-company">Calle de Larache</h3>
+
+      <p class="job-desc">
+        Manchester United mencari Pelatih Kepala (Head Coach) baru berkaliber dunia! 
+        Kami mencari pemimpin dengan lisensi UEFA Pro dan rekam jejak terbukti 
+        memenangkan gelar di liga top, yang mampu menerapkan filosofi permainan menyerang yang jelas. 
+        Kandidat ideal harus ahli dalam manajemen pemain bintang, siap bekerja di bawah tekanan global,
+        dan berkomitmen untuk mengembalikan kejayaan klub. Kirimkan segera profil dan visi Anda 
+        untuk posisi krusial di Old Trafford ini.
+
+      <div class="job-criteria">
+        <h4>Kriteria:</h4>
+        <ul>
+          <li>Memiliki Lisensi Kepelatihan Tertinggi (UEFA Pro Licence).</li>
+          <li>Memiliki rekan jejak yang apik</li>
+          <li>Mampu memanajemen para pemain.</li>
+          <li>Memiliki visi yang jelas.</li>
+          <li>Ketahanan Mental</li>
+          <li>Bisa berbahasa Inggris</li>
+        </ul>
+      </div>
+
+      <p class="more-info">
+        <strong>More info?</strong> <a href="#" class="chat-link">chat hrd</a>
+      </p>
+
+      <button class="apply-btn">Apply</button>
+    </div>
+</section>
+ <footer data-aos="fade-up">
+  <div class="footer-content">
+    <div class="footer-left">
+      <img src="images/logo.png" alt="Logo LoKer" class="footer-logo">
+      <p>
+        Buat lo semua yang nganggur ayo jangan malas! <br>
+        Ini udah disediain berbagai macam jenis pekerjaan apply nya juga gampang <br>
+        AYO KERJA!!!
+      </p>
+    </div>
+    <div class="footer-right">
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+        <h4>Lowongan</h4>
+        <p>Lapangan</p>
+        <p>Remote</p>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+        <h4>Informasi</h4>
+        <p>Kontak</p>
+        <p>Tentang Kita</p>
+        <p>Bisnis</p>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+        <h4>Support</h4>
+        <p>Help</p>
+        <p>Affiliasi</p>
+        <p>Daftar Lowongan</p>
+      </div>
+    </div>
+  <!-- Bagian ikon sosial media -->
+<div class="social-links">
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/official.loker?igsh=c2d1eDZ0bjJ1aWRn" target="_blank" rel="noopener">
+    <img src="sosmed/image 4 (1).png" alt="Instagram">
+  </a>
+
+  <!-- Gmail (kirim email langsung) -->
+  <a href="" target="_blank" rel="noopener">
+    <img src="sosmed/mail.png" alt="Gmail">
+  </a>
+
+  <!-- Twitter -->
+  <a href="https://x.com/Lokerkuuuu?t=U84mlDreUJ5AxyMcI6isYQ&s=09" target="_blank" rel="noopener">
+    <img src="sosmed/image 5.png" alt="Twitter">
+  </a>
+</div>
+    <hr class="footer-line">
+  </div>
+</footer>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,  // kecepatan animasi
+      once: true,      // animasi hanya jalan sekali
+      offset: 100      // jarak trigger animasi
+    });
+  </script>
+</body>
+</html>
